@@ -1,4 +1,4 @@
-In an effort to further support FHIR R4, R4B, and R5 DSTU2/STU3 will be deprecated from the Meld Codebase & Meld Hosted Platform (https://meld.interop.community). 
+In an effort to further support FHIR R4, R4B, and R5, DSTU2/STU3 will be deprecated from the Meld Codebase & Meld Hosted Platform (https://meld.interop.community). 
 
 The FHIR Community is more actively using and supporting R4, R4B, and R5, so this decision is being made to align with the larger FHIR community. DSTU2 has not had a new version supported by HAPI since HAPI FHIR 1.2 and STU3 has not had a new version supported by HAPI since HAPI FHIR 2.3. 
 
